@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?><?xml-stylesheet type="text/xsl" href="rss.xsl"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+    <channel>
+        <title>Our Website Blog</title>
+        <link>https://ylikl.github.io/webpage_of_us/garden-of-eden</link>
+        <description>Our Website Blog</description>
+        <lastBuildDate>Sun, 21 Sep 2025 00:00:00 GMT</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <generator>https://github.com/jpmonette/feed</generator>
+        <language>zh-Hans</language>
+        <item>
+            <title><![CDATA[EMERGENCY ANNOUNCEMENT]]></title>
+            <link>https://ylikl.github.io/webpage_of_us/garden-of-eden/emergency-announcement</link>
+            <guid>https://ylikl.github.io/webpage_of_us/garden-of-eden/emergency-announcement</guid>
+            <pubDate>Sun, 21 Sep 2025 00:00:00 GMT</pubDate>
+            <description><![CDATA[因不可抗力因素，本栏目无限期暂停更新。]]></description>
+            <content:encoded><![CDATA[<p>因不可抗力因素，本栏目无限期暂停更新。</p>
+<p>道路是曲折的，前途是美好的，衷心祝愿事物总是曲折上升。</p>]]></content:encoded>
+            <author>ylikl@connect.ust.hk (Yukun)</author>
+            <category>announcement</category>
+            <category>pause</category>
+            <category>update</category>
+            <category>milestone</category>
+        </item>
+        <item>
+            <title><![CDATA[Welcome]]></title>
+            <link>https://ylikl.github.io/webpage_of_us/garden-of-eden/welcome</link>
+            <guid>https://ylikl.github.io/webpage_of_us/garden-of-eden/welcome</guid>
+            <pubDate>Wed, 17 Sep 2025 00:00:00 GMT</pubDate>
+            <description><![CDATA[此博客是为了那些值得纪念的日子，或是那些美妙的瞬间。]]></description>
+            <content:encoded><![CDATA[<p><a href="https://docusaurus.io/docs/blog" target="_blank" rel="noopener noreferrer">此博客</a>是为了那些值得纪念的日子，或是那些美妙的瞬间。</p>
+<p>记忆总是脆弱，以至于它会更清楚地记住痛苦而非快乐。但文字的意义正在于此，它会带给我们快乐，回忆，和坚定的前行。</p>
+<p>让我们一起走下去吧~</p>
+<p><img decoding="async" loading="lazy" alt="Handshake" src="https://ylikl.github.io/webpage_of_us/assets/images/handshake-0cda2174daf5fc79611854b1dca36abe.jpg" width="1279" height="1706" class="img_ev3q"></p>]]></content:encoded>
+            <author>ylikl@connect.ust.hk (Yukun)</author>
+            <category>start</category>
+            <category>photos</category>
+            <category>blog</category>
+        </item>
+        <item>
+            <title><![CDATA[海南之旅]]></title>
+            <link>https://ylikl.github.io/webpage_of_us/garden-of-eden/hainan-trip</link>
+            <guid>https://ylikl.github.io/webpage_of_us/garden-of-eden/hainan-trip</guid>
+            <pubDate>Tue, 26 Aug 2025 00:00:00 GMT</pubDate>
+            <description><![CDATA[海岛短暂的一聚，仓促但充实。尽管有台风，见了朋友，吃了美食。]]></description>
+            <content:encoded><![CDATA[<p>海岛短暂的一聚，仓促但充实。尽管有台风，见了朋友，吃了美食。</p>
+<p>有冲突，有伤心，但也有亲密，有交谈，有快乐。</p>
+<p><img decoding="async" loading="lazy" alt="贵州火锅" src="https://ylikl.github.io/webpage_of_us/assets/images/hainan-food-1-846031e982a08b1b229f45287390f273.jpg" width="1706" height="1280" class="img_ev3q"></p>
+<p><img decoding="async" loading="lazy" alt="椰子鸡" src="https://ylikl.github.io/webpage_of_us/assets/images/hainan-food-2-55e590f9b3be03a1a0dce1edeb655f9d.jpg" width="1706" height="1280" class="img_ev3q"></p>
+<p>当经历过有些事情，就再难以忘怀，这，像极了爱情。</p>]]></content:encoded>
+            <author>ylikl@connect.ust.hk (Yukun)</author>
+            <category>trip</category>
+            <category>photos</category>
+            <category>first try</category>
+            <category>blog</category>
+        </item>
+        <item>
+            <title><![CDATA[深圳短聚]]></title>
+            <link>https://ylikl.github.io/webpage_of_us/garden-of-eden/shenzhen-gathering</link>
+            <guid>https://ylikl.github.io/webpage_of_us/garden-of-eden/shenzhen-gathering</guid>
+            <pubDate>Sun, 27 Jul 2025 00:00:00 GMT</pubDate>
+            <description><![CDATA[两个糟糕事情的结合，促成了极其短暂的见面，真是十分的短。]]></description>
+            <content:encoded><![CDATA[<p>两个糟糕事情的结合，促成了极其短暂的见面，真是十分的短。</p>
+<p>有菠萝包和牛肉火锅，还有医院的不安和局促。意犹未尽，意犹未尽。
+<img decoding="async" loading="lazy" alt="菠萝包" src="https://ylikl.github.io/webpage_of_us/assets/images/shenzhen-breads-f10af35877a1a52f07701473a77d9f46.jpg" width="1280" height="960" class="img_ev3q"></p>
+<p><img decoding="async" loading="lazy" alt="长路漫漫" src="https://ylikl.github.io/webpage_of_us/assets/images/shenzhen-map-1bb87101d13c562f5a3af802f0562c62.jpg" width="1080" height="692" class="img_ev3q"></p>]]></content:encoded>
+            <author>ylikl@connect.ust.hk (Yukun)</author>
+            <category>trip</category>
+            <category>photos</category>
+            <category>blog</category>
+        </item>
+        <item>
+            <title><![CDATA[合肥之旅]]></title>
+            <link>https://ylikl.github.io/webpage_of_us/garden-of-eden/hefei-trip</link>
+            <guid>https://ylikl.github.io/webpage_of_us/garden-of-eden/hefei-trip</guid>
+            <pubDate>Sat, 19 Jul 2025 00:00:00 GMT</pubDate>
+            <description><![CDATA[我们听了张杰的演唱会，还吃了著名的臭鳜鱼，下料真的超重。 天气湿热难耐，但气氛仍然热闹十足。]]></description>
+            <content:encoded><![CDATA[<p>我们听了张杰的演唱会，还吃了著名的臭鳜鱼，下料真的超重。 天气湿热难耐，但气氛仍然热闹十足。</p>
+<p><img decoding="async" loading="lazy" alt="演唱会" src="https://ylikl.github.io/webpage_of_us/assets/images/hefei-show-24202525be50a8a63917d9f0e787e1c7.jpg" width="1706" height="1280" class="img_ev3q"></p>
+<p>我还学会了如何正确地使用皮肤护理的装备，卷发棒，以及超棒的香水。还有要谨慎的对待神圣的海底捞。
+<img decoding="async" loading="lazy" alt="玫瑰花" src="https://ylikl.github.io/webpage_of_us/assets/images/hefei-rose-63d7297a5c4f9e802cedd6759b6ca08e.jpg" width="960" height="1280" class="img_ev3q"></p>
+<p><img decoding="async" loading="lazy" alt="玫瑰花" src="https://ylikl.github.io/webpage_of_us/assets/images/hefei-gifts-e3b6206478a081d1996f16413d4d68a0.jpg" width="1280" height="1706" class="img_ev3q"></p>
+<p>yeeeeeeaaaaaagh!!!!</p>]]></content:encoded>
+            <author>ylikl@connect.ust.hk (Yukun)</author>
+            <category>trip</category>
+            <category>photos</category>
+            <category>blog</category>
+        </item>
+        <item>
+            <title><![CDATA[快乐的迪士尼]]></title>
+            <link>https://ylikl.github.io/webpage_of_us/garden-of-eden/Disney-trip</link>
+            <guid>https://ylikl.github.io/webpage_of_us/garden-of-eden/Disney-trip</guid>
+            <pubDate>Tue, 01 Jul 2025 00:00:00 GMT</pubDate>
+            <description><![CDATA[去迪士尼乐园时还在下小雨，但是反而变得凉爽。我们逛了许多地方，买了许多周边，玩得十分尽兴。]]></description>
+            <content:encoded><![CDATA[<p>去迪士尼乐园时还在下小雨，但是反而变得凉爽。我们逛了许多地方，买了许多周边，玩得十分尽兴。
+<img decoding="async" loading="lazy" alt="迪士尼周边" src="https://ylikl.github.io/webpage_of_us/assets/images/disney-hats-2af3663c54eb90ebcc38a2f72c9e911d.jpg" width="1280" height="1706" class="img_ev3q"></p>
+<p>在最后的夜晚，有盛大且绚丽的烟花，迪士尼乐园给人美好的幻梦，不愿意再醒来。</p>
+<p>以及十分局促且有意义的会面，“双方有了坦率地交流和卓越的进展”。 当然还有家具的组装环节，但是板材错误，没能搭建起来，可惜可惜。
+<img decoding="async" loading="lazy" alt="装家具" src="https://ylikl.github.io/webpage_of_us/assets/images/disney-furniture-1445fb93a5f2f637b0369cce9dd49f60.jpg" width="960" height="1280" class="img_ev3q"></p>]]></content:encoded>
+            <author>ylikl@connect.ust.hk (Yukun)</author>
+            <category>trip</category>
+            <category>photos</category>
+            <category>blog</category>
+        </item>
+        <item>
+            <title><![CDATA[湘赣两地行]]></title>
+            <link>https://ylikl.github.io/webpage_of_us/garden-of-eden/jiangxi-hunan-trip</link>
+            <guid>https://ylikl.github.io/webpage_of_us/garden-of-eden/jiangxi-hunan-trip</guid>
+            <pubDate>Fri, 13 Jun 2025 00:00:00 GMT</pubDate>
+            <description><![CDATA[在确认心意后的第一次见面，实在是发生了太多太多事情，琳琅满目目不暇接。]]></description>
+            <content:encoded><![CDATA[<p>在确认心意后的第一次见面，实在是发生了太多太多事情，琳琅满目目不暇接。</p>
+<p>南昌相见的第一天，我们交换礼物，逛了山姆，走出门抬头看，望见了最绚丽的晚霞，如梦如幻，摄人魂魄。然后赶去了大会堂拍照，甚至还赶上了滕王阁夜景。
+<img decoding="async" loading="lazy" alt="南昌晚霞" src="https://ylikl.github.io/webpage_of_us/assets/images/xianggan-night-47747ab8a7715b8102af1ac55d4e332a.jpg" width="1280" height="1706" class="img_ev3q"></p>
+<p>第二天，起大早，去婺源，过鄱阳湖，烟波浩渺浩浩汤汤。婺源篁岭美不胜收，像极了素颜的美人，清水出芙蓉，天生丽质风姿绰约。
+<img decoding="async" loading="lazy" alt="篁岭晒秋" src="https://ylikl.github.io/webpage_of_us/assets/images/xianggan-view-1ad6e64ecb49a069be9ce8d272485d03.jpg" width="1280" height="2013" class="img_ev3q"></p>
+<p>第三天，赴长沙，行程拉满，橘子洲头烈日当空摩肩接踵。晚上的南昌摩天轮玩得尽兴，波光粼粼的江面，炫彩靓丽的夜景。
+<img decoding="async" loading="lazy" alt="橘子洲头" src="https://ylikl.github.io/webpage_of_us/assets/images/xianggan-mao-098f361ecaf83f5e2198c80e3c2dea24.jpg" width="1280" height="960" class="img_ev3q"></p>
+<p>第四天，万寿宫，蛤蟆街，打平伙，吃榴莲。 面红耳赤口舌生津，痛并快乐着，依依惜别。
+<img decoding="async" loading="lazy" alt="打平伙" src="https://ylikl.github.io/webpage_of_us/assets/images/xianggan-food-1009e51facc560578f41e9bf47ee693c.jpg" width="1706" height="1279" class="img_ev3q"></p>]]></content:encoded>
+            <author>ylikl@connect.ust.hk (Yukun)</author>
+            <category>trip</category>
+            <category>photos</category>
+            <category>blog</category>
+        </item>
+        <item>
+            <title><![CDATA[更进一步]]></title>
+            <link>https://ylikl.github.io/webpage_of_us/garden-of-eden/further-step</link>
+            <guid>https://ylikl.github.io/webpage_of_us/garden-of-eden/further-step</guid>
+            <pubDate>Wed, 07 May 2025 00:00:00 GMT</pubDate>
+            <description><![CDATA[危机感和现实总能带给人教训，日久生情，由情生嫉，爱情是自私，是占有。大雨滂沱，夜晚潮热难耐；力挽狂澜亡羊补牢悔不当初。]]></description>
+            <content:encoded><![CDATA[<p>危机感和现实总能带给人教训，日久生情，由情生嫉，爱情是自私，是占有。大雨滂沱，夜晚潮热难耐；力挽狂澜亡羊补牢悔不当初。</p>
+<p><img decoding="async" loading="lazy" alt="打平伙" src="https://ylikl.github.io/webpage_of_us/assets/images/furtherstep-rain-69c40a4c8e5d58913ae41464b5b79a77.jpg" width="1706" height="1279" class="img_ev3q">
+有时候，只有面临失去的危险，我们才会意识到什么是真正重要的。</p>]]></content:encoded>
+            <author>ylikl@connect.ust.hk (Yukun)</author>
+            <category>relationship</category>
+            <category>progress</category>
+            <category>love</category>
+            <category>milestone</category>
+        </item>
+        <item>
+            <title><![CDATA[熟稔]]></title>
+            <link>https://ylikl.github.io/webpage_of_us/garden-of-eden/where-story-starts</link>
+            <guid>https://ylikl.github.io/webpage_of_us/garden-of-eden/where-story-starts</guid>
+            <pubDate>Sat, 10 Sep 2022 00:00:00 GMT</pubDate>
+            <description><![CDATA[一句中秋的问候，我们再不是断断续续的聊天，而是开始变为互相的聊天对象；言笑晏晏，相见恨晚，口无遮拦。]]></description>
+            <content:encoded><![CDATA[<p>一句中秋的问候，我们再不是断断续续的聊天，而是开始变为互相的聊天对象；言笑晏晏，相见恨晚，口无遮拦。</p>
+<p>从那个中秋节开始，我们的对话变得频繁而亲密，仿佛有说不完的话题。</p>]]></content:encoded>
+            <author>ylikl@connect.ust.hk (Yukun)</author>
+            <category>hello talk</category>
+            <category>start</category>
+            <category>milestone</category>
+        </item>
+        <item>
+            <title><![CDATA[故事开始的地方]]></title>
+            <link>https://ylikl.github.io/webpage_of_us/garden-of-eden/first-sight</link>
+            <guid>https://ylikl.github.io/webpage_of_us/garden-of-eden/first-sight</guid>
+            <pubDate>Tue, 28 May 2019 00:00:00 GMT</pubDate>
+            <description><![CDATA[种种机缘巧合，我们在考场坐上了前后排。明眸皓齿，巧笑嫣然，于是加了QQ；一切的一切也从此开始。]]></description>
+            <content:encoded><![CDATA[<p>种种机缘巧合，我们在考场坐上了前后排。明眸皓齿，巧笑嫣然，于是加了QQ；一切的一切也从此开始。</p>
+<p>仔细较真的说，是在四考场51班级的靠窗第二列最后两个座位，7号和8号座位。</p>
+<p>考试总是在很晚结束，非常晚。</p>]]></content:encoded>
+            <author>ylikl@connect.ust.hk (Yukun)</author>
+            <category>first sight</category>
+            <category>start</category>
+            <category>milestone</category>
+        </item>
+    </channel>
+</rss>

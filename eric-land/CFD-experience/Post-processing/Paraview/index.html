@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="zh-Hans" dir="ltr" class="docs-wrapper plugin-docs plugin-id-eric-docs docs-version-current docs-doc-page docs-doc-id-CFD-experience/Post-processing/Paraview" data-has-hydrated="false">
+<head>
+<meta charset="UTF-8">
+<meta name="generator" content="Docusaurus v3.8.1">
+<title data-rh="true">ParaView Visualization: A Brief Introduction | Our Website</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:image" content="https://ylikl.github.io/webpage_of_us/img/deus-est-machina.jpg"><meta data-rh="true" name="twitter:image" content="https://ylikl.github.io/webpage_of_us/img/deus-est-machina.jpg"><meta data-rh="true" property="og:url" content="https://ylikl.github.io/webpage_of_us/eric-land/CFD-experience/Post-processing/Paraview"><meta data-rh="true" property="og:locale" content="zh_Hans"><meta data-rh="true" name="docusaurus_locale" content="zh-Hans"><meta data-rh="true" name="docsearch:language" content="zh-Hans"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-eric-docs-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-eric-docs-current"><meta data-rh="true" property="og:title" content="ParaView Visualization: A Brief Introduction | Our Website"><meta data-rh="true" name="description" content="What is ParaView?"><meta data-rh="true" property="og:description" content="What is ParaView?"><link data-rh="true" rel="icon" href="/webpage_of_us/img/favicon.ico"><link data-rh="true" rel="canonical" href="https://ylikl.github.io/webpage_of_us/eric-land/CFD-experience/Post-processing/Paraview"><link data-rh="true" rel="alternate" href="https://ylikl.github.io/webpage_of_us/eric-land/CFD-experience/Post-processing/Paraview" hreflang="zh-Hans"><link data-rh="true" rel="alternate" href="https://ylikl.github.io/webpage_of_us/eric-land/CFD-experience/Post-processing/Paraview" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Some CFD experience","item":"https://ylikl.github.io/webpage_of_us/eric-land/category/some-cfd-experience-1"},{"@type":"ListItem","position":2,"name":"post-processing","item":"https://ylikl.github.io/webpage_of_us/eric-land/category/post-processing-1"},{"@type":"ListItem","position":3,"name":"ParaView Visualization: A Brief Introduction","item":"https://ylikl.github.io/webpage_of_us/eric-land/CFD-experience/Post-processing/Paraview"}]}</script><link rel="alternate" type="application/rss+xml" href="/webpage_of_us/blog/rss.xml" title="Our Website RSS Feed">
+<link rel="alternate" type="application/atom+xml" href="/webpage_of_us/blog/atom.xml" title="Our Website Atom Feed">
+
+
+
+
+
+
+<link rel="alternate" type="application/rss+xml" href="/webpage_of_us/eric/rss.xml" title="Our Website RSS Feed">
+<link rel="alternate" type="application/atom+xml" href="/webpage_of_us/eric/atom.xml" title="Our Website Atom Feed">
+<link rel="alternate" type="application/rss+xml" href="/webpage_of_us/garden-of-eden/rss.xml" title="Our Website RSS Feed">
+<link rel="alternate" type="application/atom+xml" href="/webpage_of_us/garden-of-eden/atom.xml" title="Our Website Atom Feed"><link rel="stylesheet" href="/webpage_of_us/assets/css/styles.95d1a2d2.css">
+<script src="/webpage_of_us/assets/js/runtime~main.6ab41b20.js" defer="defer"></script>
+<script src="/webpage_of_us/assets/js/main.b9ae561b.js" defer="defer"></script>
+</head>
+<body class="navigation-with-keyboard">
+<svg xmlns="http://www.w3.org/2000/svg" style="display: none;"><defs>
+<symbol id="theme-svg-external-link" viewBox="0 0 24 24"><path fill="currentColor" d="M21 13v10h-21v-19h12v2h-10v15h17v-8h2zm3-12h-10.988l4.035 4-6.977 7.07 2.828 2.828 6.977-7.07 4.125 4.172v-11z"/></symbol>
+</defs></svg>
+<script>!function(){var t="light";var e=function(){try{return new URLSearchParams(window.location.search).get("docusaurus-theme")}catch(t){}}()||function(){try{return window.localStorage.getItem("theme")}catch(t){}}();document.documentElement.setAttribute("data-theme",e||t),document.documentElement.setAttribute("data-theme-choice",e||t)}(),function(){try{const c=new URLSearchParams(window.location.search).entries();for(var[t,e]of c)if(t.startsWith("docusaurus-data-")){var a=t.replace("docusaurus-data-","data-");document.documentElement.setAttribute(a,e)}}catch(t){}}()</script><div id="__docusaurus"><link rel="preload" as="image" href="/webpage_of_us/img/logo.svg"><div role="region" aria-label="跳到主要内容"><a class="skipToContent_fXgn" href="#__docusaurus_skipToContent_fallback">跳到主要内容</a></div><nav aria-label="主导航" class="theme-layout-navbar navbar navbar--fixed-top"><div class="navbar__inner"><div class="theme-layout-navbar-left navbar__items"><button aria-label="切换导航栏" aria-expanded="false" class="navbar__toggle clean-btn" type="button"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path stroke="currentColor" stroke-linecap="round" stroke-miterlimit="10" stroke-width="2" d="M4 7h22M4 15h22M4 23h22"></path></svg></button><a class="navbar__brand" href="/webpage_of_us/"><div class="navbar__logo"><img src="/webpage_of_us/img/logo.svg" alt="My Site Logo" class="themedComponent_mlkZ themedComponent--light_NVdE"><img src="/webpage_of_us/img/logo.svg" alt="My Site Logo" class="themedComponent_mlkZ themedComponent--dark_xIcU"></div><b class="navbar__title text--truncate">The Batcave</b></a><a class="navbar__item navbar__link" href="/webpage_of_us/research-tools/intro">有用的工具</a><a aria-current="page" class="navbar__item navbar__link navbar__link--active" href="/webpage_of_us/eric-land/intro">Eric&#x27;s Land</a><a class="navbar__item navbar__link" href="/webpage_of_us/music">Box of Pandora</a></div><div class="theme-layout-navbar-right navbar__items navbar__items--right"><a href="https://github.com/ylikl" target="_blank" rel="noopener noreferrer" class="navbar__item navbar__link">GitHub<svg width="13.5" height="13.5" aria-hidden="true" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a><div class="toggle_vylO colorModeToggle_DEke"><button class="clean-btn toggleButton_gllP toggleButtonDisabled_aARS" type="button" disabled="" title="system mode" aria-label="切换浅色/暗黑模式（当前为system mode）"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP lightToggleIcon_pyhR"><path fill="currentColor" d="M12,9c1.65,0,3,1.35,3,3s-1.35,3-3,3s-3-1.35-3-3S10.35,9,12,9 M12,7c-2.76,0-5,2.24-5,5s2.24,5,5,5s5-2.24,5-5 S14.76,7,12,7L12,7z M2,13l2,0c0.55,0,1-0.45,1-1s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S1.45,13,2,13z M20,13l2,0c0.55,0,1-0.45,1-1 s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S19.45,13,20,13z M11,2v2c0,0.55,0.45,1,1,1s1-0.45,1-1V2c0-0.55-0.45-1-1-1S11,1.45,11,2z M11,20v2c0,0.55,0.45,1,1,1s1-0.45,1-1v-2c0-0.55-0.45-1-1-1C11.45,19,11,19.45,11,20z M5.99,4.58c-0.39-0.39-1.03-0.39-1.41,0 c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0s0.39-1.03,0-1.41L5.99,4.58z M18.36,16.95 c-0.39-0.39-1.03-0.39-1.41,0c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0c0.39-0.39,0.39-1.03,0-1.41 L18.36,16.95z M19.42,5.99c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06c-0.39,0.39-0.39,1.03,0,1.41 s1.03,0.39,1.41,0L19.42,5.99z M7.05,18.36c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06 c-0.39,0.39-0.39,1.03,0,1.41s1.03,0.39,1.41,0L7.05,18.36z"></path></svg><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP darkToggleIcon_wfgR"><path fill="currentColor" d="M9.37,5.51C9.19,6.15,9.1,6.82,9.1,7.5c0,4.08,3.32,7.4,7.4,7.4c0.68,0,1.35-0.09,1.99-0.27C17.45,17.19,14.93,19,12,19 c-3.86,0-7-3.14-7-7C5,9.07,6.81,6.55,9.37,5.51z M12,3c-4.97,0-9,4.03-9,9s4.03,9,9,9s9-4.03,9-9c0-0.46-0.04-0.92-0.1-1.36 c-0.98,1.37-2.58,2.26-4.4,2.26c-2.98,0-5.4-2.42-5.4-5.4c0-1.81,0.89-3.42,2.26-4.4C12.92,3.04,12.46,3,12,3L12,3z"></path></svg><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP systemToggleIcon_QzmC"><path fill="currentColor" d="m12 21c4.971 0 9-4.029 9-9s-4.029-9-9-9-9 4.029-9 9 4.029 9 9 9zm4.95-13.95c1.313 1.313 2.05 3.093 2.05 4.95s-0.738 3.637-2.05 4.95c-1.313 1.313-3.093 2.05-4.95 2.05v-14c1.857 0 3.637 0.737 4.95 2.05z"></path></svg></button></div><div class="navbarSearchContainer_Bca1"></div></div></div><div role="presentation" class="navbar-sidebar__backdrop"></div></nav><div id="__docusaurus_skipToContent_fallback" class="theme-layout-main main-wrapper mainWrapper_z2l0"><div class="docsWrapper_hBAB"><button aria-label="回到顶部" class="clean-btn theme-back-to-top-button backToTopButton_sjWU" type="button"></button><div class="docRoot_UBD9"><aside class="theme-doc-sidebar-container docSidebarContainer_YfHR"><div class="sidebarViewport_aRkj"><div class="sidebar_njMd"><nav aria-label="文档侧边栏" class="menu thin-scrollbar menu_SIkG"><ul class="theme-doc-sidebar-menu menu__list"><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-1 menu__list-item"><a class="menu__link" href="/webpage_of_us/eric-land/intro">WELCOME</a></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="menu__link menu__link--sublist" href="/webpage_of_us/eric-land/category/个人提升-1">个人提升</a><button aria-label="展开侧边栏分类 &#x27;个人提升&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item"><div class="menu__list-item-collapsible"><a class="menu__link menu__link--sublist menu__link--active" href="/webpage_of_us/eric-land/category/some-cfd-experience-1">Some CFD experience</a><button aria-label="折叠侧边栏分类 &#x27;Some CFD experience&#x27;" aria-expanded="true" type="button" class="clean-btn menu__caret"></button></div><ul class="menu__list"><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-2 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="menu__link menu__link--sublist" tabindex="0" href="/webpage_of_us/eric-land/category/meshing-pre-processing-1">Meshing (pre-processing)</a><button aria-label="展开侧边栏分类 &#x27;Meshing (pre-processing)&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-2 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="menu__link menu__link--sublist" tabindex="0" href="/webpage_of_us/eric-land/category/solver-1">Solver</a><button aria-label="展开侧边栏分类 &#x27;Solver&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-2 menu__list-item"><div class="menu__list-item-collapsible"><a class="menu__link menu__link--sublist menu__link--active" tabindex="0" href="/webpage_of_us/eric-land/category/post-processing-1">post-processing</a><button aria-label="折叠侧边栏分类 &#x27;post-processing&#x27;" aria-expanded="true" type="button" class="clean-btn menu__caret"></button></div><ul class="menu__list"><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-3 menu__list-item"><a class="menu__link menu__link--active" aria-current="page" tabindex="0" href="/webpage_of_us/eric-land/CFD-experience/Post-processing/Paraview">ParaView Visualization: A Brief Introduction</a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-3 menu__list-item"><a class="menu__link" tabindex="0" href="/webpage_of_us/eric-land/CFD-experience/Post-processing/TecPlot">Tecplot Visualization</a></li></ul></li></ul></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="menu__link menu__link--sublist" href="/webpage_of_us/eric-land/category/machine-learning-1">Machine Learning</a><button aria-label="展开侧边栏分类 &#x27;Machine Learning&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="menu__link menu__link--sublist" href="/webpage_of_us/eric-land/category/口琴学习-1">口琴学习</a><button aria-label="展开侧边栏分类 &#x27;口琴学习&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li></ul></nav></div></div></aside><main class="docMainContainer_TBSr"><div class="container padding-top--md padding-bottom--lg"><div class="row"><div class="col docItemCol_VOVn"><div class="docItemContainer_Djhp"><article><nav class="theme-doc-breadcrumbs breadcrumbsContainer_Z_bl" aria-label="页面路径"><ul class="breadcrumbs"><li class="breadcrumbs__item"><a aria-label="主页面" class="breadcrumbs__link" href="/webpage_of_us/"><svg viewBox="0 0 24 24" class="breadcrumbHomeIcon_YNFT"><path d="M10 19v-5h4v5c0 .55.45 1 1 1h3c.55 0 1-.45 1-1v-7h1.7c.46 0 .68-.57.33-.87L12.67 3.6c-.38-.34-.96-.34-1.34 0l-8.36 7.53c-.34.3-.13.87.33.87H5v7c0 .55.45 1 1 1h3c.55 0 1-.45 1-1z" fill="currentColor"></path></svg></a></li><li class="breadcrumbs__item"><a class="breadcrumbs__link" href="/webpage_of_us/eric-land/category/some-cfd-experience-1"><span>Some CFD experience</span></a></li><li class="breadcrumbs__item"><a class="breadcrumbs__link" href="/webpage_of_us/eric-land/category/post-processing-1"><span>post-processing</span></a></li><li class="breadcrumbs__item breadcrumbs__item--active"><span class="breadcrumbs__link">ParaView Visualization: A Brief Introduction</span></li></ul></nav><div class="tocCollapsible_ETCw theme-doc-toc-mobile tocMobile_ITEo"><button type="button" class="clean-btn tocCollapsibleButton_TO0P">本页总览</button></div><div class="theme-doc-markdown markdown"><header><h1>ParaView Visualization: A Brief Introduction</h1></header>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="what-is-paraview">What is ParaView?<a href="#what-is-paraview" class="hash-link" aria-label="What is ParaView?的直接链接" title="What is ParaView?的直接链接">​</a></h2>
+<p>ParaView is an open-source, multi-platform data analysis and visualization application developed by Kitware. It&#x27;s widely used for visualizing extremely large datasets in scientific computing, engineering, and research.</p>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="key-features">Key Features<a href="#key-features" class="hash-link" aria-label="Key Features的直接链接" title="Key Features的直接链接">​</a></h2>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="1-cross-platform--open-source">1. <strong>Cross-Platform &amp; Open Source</strong><a href="#1-cross-platform--open-source" class="hash-link" aria-label="1-cross-platform--open-source的直接链接" title="1-cross-platform--open-source的直接链接">​</a></h3>
+<ul>
+<li>Free to use and modify</li>
+<li>Available on Windows, Linux, and macOS</li>
+<li>Active community support</li>
+</ul>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="2-large-data-handling">2. <strong>Large Data Handling</strong><a href="#2-large-data-handling" class="hash-link" aria-label="2-large-data-handling的直接链接" title="2-large-data-handling的直接链接">​</a></h3>
+<ul>
+<li>Distributed computing capabilities</li>
+<li>Memory-efficient streaming</li>
+<li>Handles datasets with billions of cells</li>
+</ul>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="3-multiple-data-formats">3. <strong>Multiple Data Formats</strong><a href="#3-multiple-data-formats" class="hash-link" aria-label="3-multiple-data-formats的直接链接" title="3-multiple-data-formats的直接链接">​</a></h3>
+<ul>
+<li>VTK formats (.vtk, .vtu, .vtp)</li>
+<li>CFD formats (OpenFOAM, FLUENT, STAR-CCM+)</li>
+<li>Image formats (PNG, JPEG, TIFF)</li>
+<li>Export formats (X3D, VRML, PDF)</li>
+</ul>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="basic-workflow">Basic Workflow<a href="#basic-workflow" class="hash-link" aria-label="Basic Workflow的直接链接" title="Basic Workflow的直接链接">​</a></h2>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="1-loading-data">1. <strong>Loading Data</strong><a href="#1-loading-data" class="hash-link" aria-label="1-loading-data的直接链接" title="1-loading-data的直接链接">​</a></h3>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><span class="token-line" style="color:#393A34"><span class="token plain">File → Open</span><br></span></code></pre></div></div>
+<ul>
+<li>Navigate to your data file</li>
+<li>ParaView automatically detects file type</li>
+<li>Click &quot;Apply&quot; in Properties panel</li>
+</ul>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="2-pipeline-structure">2. <strong>Pipeline Structure</strong><a href="#2-pipeline-structure" class="hash-link" aria-label="2-pipeline-structure的直接链接" title="2-pipeline-structure的直接链接">​</a></h3>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><span class="token-line" style="color:#393A34"><span class="token plain">Source → Filters → Representation</span><br></span></code></pre></div></div>
+<ul>
+<li><strong>Sources</strong>: Data readers, primitive generators</li>
+<li><strong>Filters</strong>: Transform and analyze data</li>
+<li><strong>Representations</strong>: How data is displayed</li>
+</ul>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="3-interface-overview">3. <strong>Interface Overview</strong><a href="#3-interface-overview" class="hash-link" aria-label="3-interface-overview的直接链接" title="3-interface-overview的直接链接">​</a></h3>
+<p><strong>Pipeline Browser</strong>: Shows your visualization pipeline
+<strong>Properties Panel</strong>: Adjust parameters for selected object
+<strong>Viewport</strong>: Main visualization area
+<strong>Toolbars</strong>: Quick access to common functions</p>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="common-visualization-techniques">Common Visualization Techniques<a href="#common-visualization-techniques" class="hash-link" aria-label="Common Visualization Techniques的直接链接" title="Common Visualization Techniques的直接链接">​</a></h2>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="contour-plks"><strong>Contour Plks</strong><a href="#contour-plks" class="hash-link" aria-label="contour-plks的直接链接" title="contour-plks的直接链接">​</a></h3>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><span class="token-line" style="color:#393A34"><span class="token plain">Filters → Alphabetical → Contour</span><br></span></code></pre></div></div>
+<ul>
+<li>Set iso-value for specific variable</li>
+<li>Creates surfaces of constant value</li>
+</ul>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="slice-plks"><strong>Slice Plks</strong><a href="#slice-plks" class="hash-link" aria-label="slice-plks的直接链接" title="slice-plks的直接链接">​</a></h3>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><span class="token-line" style="color:#393A34"><span class="token plain">Filters → Alphabetical → Slice</span><br></span></code></pre></div></div>
+<ul>
+<li>Cut through dataset with plane</li>
+<li>Show interior data values</li>
+</ul>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="streamlines"><strong>Streamlines</strong><a href="#streamlines" class="hash-link" aria-label="streamlines的直接链接" title="streamlines的直接链接">​</a></h3>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><span class="token-line" style="color:#393A34"><span class="token plain">Filters → Alphabetical → Stream Tracer</span><br></span></code></pre></div></div>
+<ul>
+<li>Visualize flow patterns</li>
+<li>Set seed points for tracing</li>
+</ul>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="clip-filters"><strong>Clip Filters</strong><a href="#clip-filters" class="hash-link" aria-label="clip-filters的直接链接" title="clip-filters的直接链接">​</a></h3>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#393A34;background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"><span class="token-line" style="color:#393A34"><span class="token plain">Filters → Alphabetical → Clip</span><br></span></code></pre></div></div>
+<ul>
+<li>Remove portions of dataset</li>
+<li>Use planes or boxes</li>
+</ul>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="basic-tutorial-visualizing-pressure">Basic Tutorial: Visualizing Pressure<a href="#basic-tutorial-visualizing-pressure" class="hash-link" aria-label="Basic Tutorial: Visualizing Pressure的直接链接" title="Basic Tutorial: Visualizing Pressure的直接链接">​</a></h2>
+<ol>
+<li>
+<p><strong>Load your CFD data</strong></p>
+<ul>
+<li>File → Open → Select your case file</li>
+<li>Click &quot;Apply&quot;</li>
+</ul>
+</li>
+<li>
+<p><strong>Create a surface</strong></p>
+<ul>
+<li>Filters → Alphabetical → Extract Surface</li>
+<li>Select your data in Pipeline Browser</li>
+<li>Click &quot;Apply&quot;</li>
+</ul>
+</li>
+<li>
+<p><strong>Color by pressure</strong></p>
+<ul>
+<li>In Properties panel, find &quot;Coloring&quot;</li>
+<li>Select &quot;Pressure&quot; from dropdown</li>
+<li>Adjust color map as needed</li>
+</ul>
+</li>
+<li>
+<p><strong>Add contour lines</strong></p>
+<ul>
+<li>With surface selected: Filters → Contour</li>
+<li>Set contour values</li>
+<li>Click &quot;Apply&quot;</li>
+</ul>
+</li>
+</ol>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="useful-shortcuts--tips">Useful Shortcuts &amp; Tips<a href="#useful-shortcuts--tips" class="hash-link" aria-label="Useful Shortcuts &amp; Tips的直接链接" title="Useful Shortcuts &amp; Tips的直接链接">​</a></h2>
+<ul>
+<li><code>Spacebar</code> - Toggle visibility of selected object</li>
+<li><code>Ctrl+Space</code> - Reset camera to view all data</li>
+<li><code>Mouse Wheel</code> - Zoom in/out</li>
+<li><code>Left Click + Drag</code> - Rotate 3D view</li>
+<li><code>Middle Click + Drag</code> - Pan view</li>
+</ul>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="animation--time-series">Animation &amp; Time Series<a href="#animation--time-series" class="hash-link" aria-label="Animation &amp; Time Series的直接链接" title="Animation &amp; Time Series的直接链接">​</a></h2>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="playing-animations"><strong>Playing Animations</strong><a href="#playing-animations" class="hash-link" aria-label="playing-animations的直接链接" title="playing-animations的直接链接">​</a></h3>
+<ul>
+<li>Use VCR controls in toolbar</li>
+<li>Adjust time step size</li>
+<li>Create animations with <code>File → Save Animation</code></li>
+</ul>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="time-analysis"><strong>Time Analysis</strong><a href="#time-analysis" class="hash-link" aria-label="time-analysis的直接链接" title="time-analysis的直接链接">​</a></h3>
+<ul>
+<li>ParaView automatically detects time steps</li>
+<li>Use <code>Filters → Temporal</code> for time-based analysis</li>
+<li>Create time-varying visualizations</li>
+</ul>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="advanced-features">Advanced Features<a href="#advanced-features" class="hash-link" aria-label="Advanced Features的直接链接" title="Advanced Features的直接链接">​</a></h2>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="calculator-filter"><strong>Calculator Filter</strong><a href="#calculator-filter" class="hash-link" aria-label="calculator-filter的直接链接" title="calculator-filter的直接链接">​</a></h3>
+<ul>
+<li>Create new variables from existing ones</li>
+<li>Mathematical operations on dataset</li>
+<li><code>Filters → Alphabetical → Calculator</code></li>
+</ul>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="python-scripting"><strong>Python Scripting</strong><a href="#python-scripting" class="hash-link" aria-label="python-scripting的直接链接" title="python-scripting的直接链接">​</a></h3>
+<ul>
+<li>Automate repetitive tasks</li>
+<li>Batch processing capabilities</li>
+<li>Access via <code>Tools → Python Shell</code></li>
+</ul>
+<h3 class="anchor anchorWithStickyNavbar_LWe7" id="parallel-processing"><strong>Parallel Processing</strong><a href="#parallel-processing" class="hash-link" aria-label="parallel-processing的直接链接" title="parallel-processing的直接链接">​</a></h3>
+<ul>
+<li>Distribute computation across multiple cores</li>
+<li>Handle larger-than-memory datasets</li>
+<li>Launch with <code>mpirun -np 4 paraview</code></li>
+</ul>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="best-practices">Best Practices<a href="#best-practices" class="hash-link" aria-label="Best Practices的直接链接" title="Best Practices的直接链接">​</a></h2>
+<ol>
+<li>
+<p><strong>Build Pipeline Incrementally</strong></p>
+<ul>
+<li>Test each filter as you add it</li>
+<li>Use <code>Spacebar</code> to toggle visibility</li>
+</ul>
+</li>
+<li>
+<p><strong>Manage Memory</strong></p>
+<ul>
+<li>Use &quot;Apply&quot; cautiously with large data</li>
+<li>Consider using representative subsets</li>
+</ul>
+</li>
+<li>
+<p><strong>Save State</strong></p>
+<ul>
+<li><code>File → Save State</code> saves your entire workspace</li>
+<li>Can be reloaded later</li>
+</ul>
+</li>
+<li>
+<p><strong>Use Color Effectively</strong></p>
+<ul>
+<li>Choose perceptually uniform colormaps</li>
+<li>Ensure adequate contrast</li>
+<li>Include color legends</li>
+</ul>
+</li>
+</ol>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="exporting-results">Exporting Results<a href="#exporting-results" class="hash-link" aria-label="Exporting Results的直接链接" title="Exporting Results的直接链接">​</a></h2>
+<ul>
+<li><strong>Screenshots</strong>: <code>File → Save Screenshot</code></li>
+<li><strong>Animations</strong>: <code>File → Save Animation</code></li>
+<li><strong>Data</strong>: Export processed data in various formats</li>
+<li><strong>State Files</strong>: Save entire session for later</li>
+</ul>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="getting-help">Getting Help<a href="#getting-help" class="hash-link" aria-label="Getting Help的直接链接" title="Getting Help的直接链接">​</a></h2>
+<ul>
+<li><strong>Help Menu</strong>: Built-in documentation</li>
+<li><strong>ParaView Wiki</strong>: Detailed tutorials and examples</li>
+<li><strong>Mailing List</strong>: Active community support</li>
+<li><strong>Examples</strong>: Sample datasets in installation directory</li>
+</ul>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="next-steps">Next Steps<a href="#next-steps" class="hash-link" aria-label="Next Steps的直接链接" title="Next Steps的直接链接">​</a></h2>
+<ol>
+<li>Try the built-in tutorial datasets</li>
+<li>Experiment with different filters</li>
+<li>Learn basic Python scripting for automation</li>
+<li>Explore the ParaView Guide for advanced techniques</li>
+</ol>
+<p>ParaView&#x27;s power grows with practice - start with simple visualizations and gradually explore its extensive capabilities!</p>
+<pre tabindex="0" class="codeBlockStandalone_MEMb thin-scrollbar codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#393A34;--prism-background-color:#f6f8fa"><code class="codeBlockLines_e6Vv"></code></pre></div></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="文件选项卡"><a class="pagination-nav__link pagination-nav__link--prev" href="/webpage_of_us/eric-land/category/post-processing-1"><div class="pagination-nav__sublabel">上一页</div><div class="pagination-nav__label">post-processing</div></a><a class="pagination-nav__link pagination-nav__link--next" href="/webpage_of_us/eric-land/CFD-experience/Post-processing/TecPlot"><div class="pagination-nav__sublabel">下一页</div><div class="pagination-nav__label">Tecplot Visualization</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#what-is-paraview" class="table-of-contents__link toc-highlight">What is ParaView?</a></li><li><a href="#key-features" class="table-of-contents__link toc-highlight">Key Features</a><ul><li><a href="#1-cross-platform--open-source" class="table-of-contents__link toc-highlight">1. <strong>Cross-Platform &amp; Open Source</strong></a></li><li><a href="#2-large-data-handling" class="table-of-contents__link toc-highlight">2. <strong>Large Data Handling</strong></a></li><li><a href="#3-multiple-data-formats" class="table-of-contents__link toc-highlight">3. <strong>Multiple Data Formats</strong></a></li></ul></li><li><a href="#basic-workflow" class="table-of-contents__link toc-highlight">Basic Workflow</a><ul><li><a href="#1-loading-data" class="table-of-contents__link toc-highlight">1. <strong>Loading Data</strong></a></li><li><a href="#2-pipeline-structure" class="table-of-contents__link toc-highlight">2. <strong>Pipeline Structure</strong></a></li><li><a href="#3-interface-overview" class="table-of-contents__link toc-highlight">3. <strong>Interface Overview</strong></a></li></ul></li><li><a href="#common-visualization-techniques" class="table-of-contents__link toc-highlight">Common Visualization Techniques</a><ul><li><a href="#contour-plks" class="table-of-contents__link toc-highlight"><strong>Contour Plks</strong></a></li><li><a href="#slice-plks" class="table-of-contents__link toc-highlight"><strong>Slice Plks</strong></a></li><li><a href="#streamlines" class="table-of-contents__link toc-highlight"><strong>Streamlines</strong></a></li><li><a href="#clip-filters" class="table-of-contents__link toc-highlight"><strong>Clip Filters</strong></a></li></ul></li><li><a href="#basic-tutorial-visualizing-pressure" class="table-of-contents__link toc-highlight">Basic Tutorial: Visualizing Pressure</a></li><li><a href="#useful-shortcuts--tips" class="table-of-contents__link toc-highlight">Useful Shortcuts &amp; Tips</a></li><li><a href="#animation--time-series" class="table-of-contents__link toc-highlight">Animation &amp; Time Series</a><ul><li><a href="#playing-animations" class="table-of-contents__link toc-highlight"><strong>Playing Animations</strong></a></li><li><a href="#time-analysis" class="table-of-contents__link toc-highlight"><strong>Time Analysis</strong></a></li></ul></li><li><a href="#advanced-features" class="table-of-contents__link toc-highlight">Advanced Features</a><ul><li><a href="#calculator-filter" class="table-of-contents__link toc-highlight"><strong>Calculator Filter</strong></a></li><li><a href="#python-scripting" class="table-of-contents__link toc-highlight"><strong>Python Scripting</strong></a></li><li><a href="#parallel-processing" class="table-of-contents__link toc-highlight"><strong>Parallel Processing</strong></a></li></ul></li><li><a href="#best-practices" class="table-of-contents__link toc-highlight">Best Practices</a></li><li><a href="#exporting-results" class="table-of-contents__link toc-highlight">Exporting Results</a></li><li><a href="#getting-help" class="table-of-contents__link toc-highlight">Getting Help</a></li><li><a href="#next-steps" class="table-of-contents__link toc-highlight">Next Steps</a></li></ul></div></div></div></div></main></div></div></div><footer class="theme-layout-footer footer"><div class="container container-fluid"><div class="row footer__links"><div class="theme-layout-footer-column col footer__col"><div class="footer__title">Floo Powder~</div><ul class="footer__items clean-list"><li class="footer__item"><a class="footer__link-item" href="/webpage_of_us/research-tools/intro">有用的工具</a></li><li class="footer__item"><a class="footer__link-item" href="/webpage_of_us/eric-land/intro">Eric&#x27;s Land</a></li><li class="footer__item"><a class="footer__link-item" href="/webpage_of_us/music">Box of Pandora</a></li><li class="footer__item"><a class="footer__link-item" href="/webpage_of_us/eric">胡闹闲扯淡</a></li><li class="footer__item"><a class="footer__link-item" href="/webpage_of_us/movies">电影唠唠嗑</a></li></ul></div><div class="theme-layout-footer-column col footer__col"><div class="footer__title">Some Links</div><ul class="footer__items clean-list"><li class="footer__item"><a href="https://www.instagram.com/paddington_the_beaar/#" target="_blank" rel="noopener noreferrer" class="footer__link-item">Instagram<svg width="13.5" height="13.5" aria-hidden="true" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a></li><li class="footer__item"><a href="https://discord.com/users/906851933879427092" target="_blank" rel="noopener noreferrer" class="footer__link-item">Discord<svg width="13.5" height="13.5" aria-hidden="true" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a></li><li class="footer__item"><a href="https://x.com/ylikl2" target="_blank" rel="noopener noreferrer" class="footer__link-item">X<svg width="13.5" height="13.5" aria-hidden="true" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a></li><li class="footer__item"><a href="https://github.com/ylikl" target="_blank" rel="noopener noreferrer" class="footer__link-item">GitHub<svg width="13.5" height="13.5" aria-hidden="true" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a></li></ul></div><div class="theme-layout-footer-column col footer__col"><div class="footer__title">Play with me!</div><ul class="footer__items clean-list"><li class="footer__item"><a href="https://y.music.163.com/m/user?id=3419627023" target="_blank" rel="noopener noreferrer" class="footer__link-item">网易云音乐<svg width="13.5" height="13.5" aria-hidden="true" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a></li><li class="footer__item"><a href="https://steamcommunity.com/profiles/76561199134302375/" target="_blank" rel="noopener noreferrer" class="footer__link-item">Steam<svg width="13.5" height="13.5" aria-hidden="true" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a></li><li class="footer__item"><a href="https://www.weibo.com/u/7482818014" target="_blank" rel="noopener noreferrer" class="footer__link-item">微博<svg width="13.5" height="13.5" aria-hidden="true" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a></li><li class="footer__item"><a class="footer__link-item" href="/webpage_of_us/payment">Buy me a coffee☕</a></li></ul></div></div><div class="footer__bottom text--center"><div class="footer__copyright">"A man is lucky if he is the first love of a woman. A woman is lucky if she is the last love of a man."<br>Copyright © 2025 Eric LEE</div></div></div></footer></div>
+</body>
+</html>

@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?><?xml-stylesheet type="text/xsl" href="atom.xsl"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <id>https://ylikl.github.io/webpage_of_us/blog</id>
+    <title>Our Website Blog</title>
+    <updated>2021-07-04T00:00:00.000Z</updated>
+    <generator>https://github.com/jpmonette/feed</generator>
+    <link rel="alternate" href="https://ylikl.github.io/webpage_of_us/blog"/>
+    <subtitle>Our Website Blog</subtitle>
+    <icon>https://ylikl.github.io/webpage_of_us/img/favicon.ico</icon>
+    <entry>
+        <title type="html"><![CDATA[夏日友晴天]]></title>
+        <id>https://ylikl.github.io/webpage_of_us/blog/luca</id>
+        <link href="https://ylikl.github.io/webpage_of_us/blog/luca"/>
+        <updated>2021-07-04T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[夏日友晴天 Luca]]></summary>
+        <content type="html"><![CDATA[<div class="movieInfo_JAaJ"><div class="moviePoster_MMQx"><img src="https://ylikl.github.io/webpage_of_us/img/movie-posters/luca.jpg" alt="夏日友晴天 海报" class="posterImage_H4Oi"></div><div class="movieDetails_Whqe"><div class="detailsGrid_rFag"><div class="detailItem_cgpA"><span class="label_vtku">📅 年份:</span><span class="value_KSJD">2021</span></div><div class="detailItem_cgpA"><span class="label_vtku">🎬 上映日期:</span><span class="value_KSJD">2021/6/13</span></div><div class="detailItem_cgpA"><span class="label_vtku">🎭 导演:</span><span class="value_KSJD">Enrico Casarosa</span></div><div class="detailItem_cgpA"><span class="label_vtku">🎬 主演:</span><span class="value_KSJD">Jacob Tremblay, Jack Dylan Grazer, Emma Berman</span></div><div class="detailItem_cgpA"><span class="label_vtku">🏷️ 类型:</span><span class="value_KSJD">动画 • 喜剧 • 奇幻 • 冒险</span></div><div class="detailItem_cgpA"><span class="label_vtku">⭐ 评分:</span><span class="value_KSJD">7.4</span></div><div class="detailItem_cgpA"><span class="label_vtku">⏱️ 时长:</span><span class="value_KSJD">95<!-- --> 分钟</span></div><div class="detailItem_cgpA"><a href="https://www.imdb.com/title/tt12801262/?ref_ext_viaplay" target="_blank" rel="noopener noreferrer" class="imdbLink_r2ho">🔗 查看IMDB</a></div></div></div></div>
+<p>夏日友晴天 Luca<br>
+<!-- -->盛夏友晴天(港) / 路卡的夏天(台) / 盧卡</p>
+<p>很有趣的一部電影，畫風童真，皮克斯打造虛擬世界的功底還是很深厚的，標准的夏日風情意大利小鎮，流暢的敘事。</p>
+<p>個人感覺和片方想要隱喻的LGBT群體（少數團體）,種族矛盾等扯不上什麽太大關係,但也算是一次新的嘗試，沒有coco和soul那麽深刻，適合小朋友觀看。</p>
+<p>感覺小鎮的人們對海怪的接受有點過於順利和簡單，或許表達的是一種美好的愿望。</p>
+<p>在这个世界上，无论你是多么与众不同，请相信，总有人愿意接纳你。</p>]]></content>
+        <author>
+            <name>Paddington Bear</name>
+            <uri>https://github.com/ylikl</uri>
+        </author>
+        <category label="动画" term="动画"/>
+        <category label="喜剧" term="喜剧"/>
+        <category label="奇幻" term="奇幻"/>
+        <category label="冒险" term="冒险"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[绿皮书]]></title>
+        <id>https://ylikl.github.io/webpage_of_us/blog/Green-Book</id>
+        <link href="https://ylikl.github.io/webpage_of_us/blog/Green-Book"/>
+        <updated>2021-06-30T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[绿皮书 Green Book]]></summary>
+        <content type="html"><![CDATA[<div class="movieInfo_JAaJ"><div class="moviePoster_MMQx"><img src="https://ylikl.github.io/webpage_of_us/img/movie-posters/Green_Book.png" alt="绿皮书 海报" class="posterImage_H4Oi"></div><div class="movieDetails_Whqe"><div class="detailsGrid_rFag"><div class="detailItem_cgpA"><span class="label_vtku">📅 年份:</span><span class="value_KSJD">2018</span></div><div class="detailItem_cgpA"><span class="label_vtku">🎬 上映日期:</span><span class="value_KSJD">2018/9/11</span></div><div class="detailItem_cgpA"><span class="label_vtku">🎭 导演:</span><span class="value_KSJD">Peter Farrelly</span></div><div class="detailItem_cgpA"><span class="label_vtku">🎬 主演:</span><span class="value_KSJD">Viggo Mortensen，Mahershala Ali，Linda Cardellini</span></div><div class="detailItem_cgpA"><span class="label_vtku">🏷️ 类型:</span><span class="value_KSJD">剧情 • 喜剧 • 音乐</span></div><div class="detailItem_cgpA"><span class="label_vtku">⭐ 评分:</span><span class="value_KSJD">9.3</span></div><div class="detailItem_cgpA"><span class="label_vtku">⏱️ 时长:</span><span class="value_KSJD">130<!-- --> 分钟</span></div><div class="detailItem_cgpA"><a href="https://www.imdb.com/title/tt6966692/" target="_blank" rel="noopener noreferrer" class="imdbLink_r2ho">🔗 查看IMDB</a></div></div></div></div>
+<p>绿皮书 Green Book
+绿簿旅友(港),幸福绿皮书(台)</p>
+<p>The world is full of lonely people waiting to make the first move。
+Falling in love with you is the easiest thing I've ever done.
+You never win with violence. You only win when you maintain your dignity.
+So if I'm not black enough, and if I'm not white enough, and if I'm not man enough, then tell me tony, what am I?</p>
+<p>绝佳好片，堪称杰作，个人认为完全力压《波西米亚狂想曲》和《黑豹》。在情节叙述和意识表达上十分流畅自然。</p>
+<p>给人的感觉是新式的公路片，特别是在一路向南的巡演过程中，铺展开分离但又连续的分情节。全片并没有宏大的叙事和场面。两个人一台车加上其他的“打酱油人物”，撑起了整部电影的框架。</p>
+<p>与其他电影例如《触不可及》这类“改变对黑人的刻板印象”不同，这次的故事反而是“黑人和白人的相互救赎”，算是反套路的一点。例如托尼劝谢利吃炸鸡，带他去黑人餐厅“献乐”，最后唐也终于打开了心扉，迈入了“纯白人”的家庭共度圣诞；唐指导托尼怎样文雅的和妻子写信，告诉他暴力不能解决一切问题尊严才能，而托尼也从一开始的扔掉黑人用过的杯子到最后邀请唐共度圣诞，前后对比意味深长。</p>
+<p>和所获奖项差不多，剪辑和剧本是全片最能拿得出手的两点。印象最深刻的场景有两个，一个是在赶往下一个演出地的路上，汽车出故障，谢利下车透气，却看到仍在南方农场辛苦劳作的黑人们，他望着自己衣衫褴褛的同胞，他的同胞也看着衣着华丽的他，相对无言。和《了不起的狐狸爸爸》中狐狸一家与狼的对视莫名相似。与另一个是在北卡罗莱纳州的罗利，谢利作为“大受欢迎”的北方音乐家，却因肤色被拒绝在室内上厕所，莫大的讽刺。</p>
+<p>虽然仍然有点好莱坞流水线电影的味道，但瑕不掩瑜。</p>]]></content>
+        <author>
+            <name>Paddington Bear</name>
+            <uri>https://github.com/ylikl</uri>
+        </author>
+        <category label="剧情" term="剧情"/>
+        <category label="喜剧" term="喜剧"/>
+        <category label="音乐" term="音乐"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[蛮荒故事]]></title>
+        <id>https://ylikl.github.io/webpage_of_us/blog/Relatos-salvajes</id>
+        <link href="https://ylikl.github.io/webpage_of_us/blog/Relatos-salvajes"/>
+        <updated>2021-06-28T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[荒蛮故事 Relatos salvajes]]></summary>
+        <content type="html"><![CDATA[<div class="movieInfo_JAaJ"><div class="moviePoster_MMQx"><img src="https://ylikl.github.io/webpage_of_us/img/movie-posters/Relatos_salvajes.jpg" alt="蛮荒故事 海报" class="posterImage_H4Oi"></div><div class="movieDetails_Whqe"><div class="detailsGrid_rFag"><div class="detailItem_cgpA"><span class="label_vtku">📅 年份:</span><span class="value_KSJD">2014</span></div><div class="detailItem_cgpA"><span class="label_vtku">🎬 上映日期:</span><span class="value_KSJD">2014/5/17</span></div><div class="detailItem_cgpA"><span class="label_vtku">🎭 导演:</span><span class="value_KSJD">Denis Villeneuve</span></div><div class="detailItem_cgpA"><span class="label_vtku">🎬 主演:</span><span class="value_KSJD">Timothée Chalamet, Rebecca Ferguson, Oscar Isaac</span></div><div class="detailItem_cgpA"><span class="label_vtku">🏷️ 类型:</span><span class="value_KSJD">剧情 • 黑暗 • 喜剧</span></div><div class="detailItem_cgpA"><span class="label_vtku">⭐ 评分:</span><span class="value_KSJD">8.1</span></div><div class="detailItem_cgpA"><span class="label_vtku">⏱️ 时长:</span><span class="value_KSJD">122<!-- --> 分钟</span></div><div class="detailItem_cgpA"><a href="https://www.imdb.com/title/tt0816692/" target="_blank" rel="noopener noreferrer" class="imdbLink_r2ho">🔗 查看IMDB</a></div></div></div></div>
+<p>荒蛮故事 Relatos salvajes</p>
+<p>又名: 生命中最抓狂的小事(台) / 无定向丧心病狂(港) / 蛮荒史 / Wild Tales</p>
+<p>6個關於復仇的小短片，組成了一篇怪異又荒誕的長電影。看似毫不相關的獨立片段，卻有著核心主旨上的聯係。表面上輕描淡寫的剪輯，赤裸裸展現了人性的醜惡面。在腐敗成風，經濟，社會嚴重不平等的社會環境下，一個個普通人在絕境下的掙扎與反抗。
+乍看起來有些無厘頭的敘事，平淡無奇且漫不經心的鏡頭語言，看完後卻能給人内心帶來震撼與反思，感受到導演對社會的尖銳抨擊。另一方面，對人性的探究也是刀刀見血。在悲劇中，每個人都不是無辜的，因爲性格或是個中原因，一步一步滑向了深淵。和所有"仇人"同歸於盡的“loser”，復仇“爲富不仁的混蛋”的侍者，大打出手直到同歸於盡的兩個“路怒症”，報復“腐敗政府”的炸彈哥，富人,律師,僕人在車禍處理中的層層博弈，喪失理智的“恩愛夫妻”，無一不展示著人性中最黑暗與暴虐的一面。</p>
+<p>發生在人類的“文明社會”，但也確實是“蠻荒故事”，很有深意的一部隱喻作品。</p>]]></content>
+        <author>
+            <name>Paddington Bear</name>
+            <uri>https://github.com/ylikl</uri>
+        </author>
+        <category label="剧情" term="剧情"/>
+        <category label="黑暗" term="黑暗"/>
+        <category label="喜剧" term="喜剧"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[守望者]]></title>
+        <id>https://ylikl.github.io/webpage_of_us/blog/Watchmen</id>
+        <link href="https://ylikl.github.io/webpage_of_us/blog/Watchmen"/>
+        <updated>2021-06-24T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[(Watchmen)台譯守护者，港譯保卫奇侠 扎導終級剪輯版]]></summary>
+        <content type="html"><![CDATA[<div class="movieInfo_JAaJ"><div class="moviePoster_MMQx"><img src="https://ylikl.github.io/webpage_of_us/img/movie-posters/Watchmen.jpg" alt="守望者 海报" class="posterImage_H4Oi"></div><div class="movieDetails_Whqe"><div class="detailsGrid_rFag"><div class="detailItem_cgpA"><span class="label_vtku">📅 年份:</span><span class="value_KSJD">2009</span></div><div class="detailItem_cgpA"><span class="label_vtku">🎬 上映日期:</span><span class="value_KSJD">2009/3/6</span></div><div class="detailItem_cgpA"><span class="label_vtku">🎭 导演:</span><span class="value_KSJD">Zack Snyder</span></div><div class="detailItem_cgpA"><span class="label_vtku">🎬 主演:</span><span class="value_KSJD">Jackie Earle Haley， Patrick Wilson，Carla Gugino</span></div><div class="detailItem_cgpA"><span class="label_vtku">🏷️ 类型:</span><span class="value_KSJD">犯罪 • 剧情 • 动作 • 超英</span></div><div class="detailItem_cgpA"><span class="label_vtku">⭐ 评分:</span><span class="value_KSJD">7.6</span></div><div class="detailItem_cgpA"><span class="label_vtku">⏱️ 时长:</span><span class="value_KSJD">215<!-- --> 分钟</span></div><div class="detailItem_cgpA"><a href="https://www.imdb.com/title/tt0409459/" target="_blank" rel="noopener noreferrer" class="imdbLink_r2ho">🔗 查看IMDB</a></div></div></div></div>
+<p>(Watchmen)台譯守护者，港譯保卫奇侠 扎導終級剪輯版
+Never surrender. Never compromise.</p>
+<p>令人印象深刻的一部片子，典型的Zack Snyder黑暗風格。個人認爲沒有普遍批評的不堪，特別是片頭曲對背景的介紹部分，對watchmen和minute men的介紹簡介有概括性，對原著的貼合性也極强，可圈可點。</p>
+<p>羅夏是全片中的重要綫索人物，心理活動也刻畫最多。他是在笑匠之後第一個查覺到異常的人，並堅持獨自發掘出真相，即使在最後也寧願死於曼哈頓博士之手而不願欺騙世人。總感覺羅夏和蝙蝠俠性格上有很多相似之處，但兩人路綫卻大不相同，有機會單獨寫一篇討論下這個有趣的人物。</p>
+<p>全片在美蘇冷戰背景下對善惡的討論堪稱深刻，在罪惡之都哥譚，派系林立黑暗不堪。由一群蒙面義警組成的隊伍自發守護著這個城市的治安。卻也收到人們的抵制。究竟何爲正義，人性本惡的觀點，都構成了電影特有的黑暗。</p>
+<p>不同的人對當下的局面的不同的解決辦法也頗有意思。羅夏對案件追究到底以牙還牙甚至因此進了監獄，真面目被告知世人。笑匠早就認定了人類沒有希望，放浪形骸直到被害。曼哈頓博士則在法老王的“計謀”下獨自到了火星。絲靈二代在和Dr.M分手後找到夜梟，又重新找回了往日的感覺。相比之下法老王下了一盤把所有人蒙在鼓裏的大棋，以曼哈頓博士為靶子使美蘇達成共識，形成了殘酷的和平。</p>
+<p>在“一超多强”的群英架構下，很難把握劇情的走向，但扎導或者説是原著卻把握得很好，法老王對決曼哈頓博士更像是人神之戰。法老王對曼哈頓博士的威脅不會大於一隻白蟻對人的威脅，卻也能達成目的。</p>
+<p>BTW，終極剪輯版插入的《黑貨船傳奇》動畫堪稱驚奇，過兩天也詳細寫一下。</p>]]></content>
+        <author>
+            <name>Paddington Bear</name>
+            <uri>https://github.com/ylikl</uri>
+        </author>
+        <category label="犯罪" term="犯罪"/>
+        <category label="剧情" term="剧情"/>
+        <category label="动作" term="动作"/>
+        <category label="超英" term="超英"/>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[V字仇杀队]]></title>
+        <id>https://ylikl.github.io/webpage_of_us/blog/V-for-Vendetta</id>
+        <link href="https://ylikl.github.io/webpage_of_us/blog/V-for-Vendetta"/>
+        <updated>2021-06-23T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[剧情简介]]></summary>
+        <content type="html"><![CDATA[<div class="movieInfo_JAaJ"><div class="moviePoster_MMQx"><img src="https://ylikl.github.io/webpage_of_us/img/movie-posters/V_for_Vendetta.jpg" alt="V字仇杀队 海报" class="posterImage_H4Oi"></div><div class="movieDetails_Whqe"><div class="detailsGrid_rFag"><div class="detailItem_cgpA"><span class="label_vtku">📅 年份:</span><span class="value_KSJD">2005</span></div><div class="detailItem_cgpA"><span class="label_vtku">🎬 上映日期:</span><span class="value_KSJD">2005/12/11</span></div><div class="detailItem_cgpA"><span class="label_vtku">🎭 导演:</span><span class="value_KSJD">James McTeigue</span></div><div class="detailItem_cgpA"><span class="label_vtku">🎬 主演:</span><span class="value_KSJD">Hugo Weaving, Natalie Portman, John Hurt, Stephen Rea</span></div><div class="detailItem_cgpA"><span class="label_vtku">🏷️ 类型:</span><span class="value_KSJD">科幻 • 政治 • 惊悚</span></div><div class="detailItem_cgpA"><span class="label_vtku">⭐ 评分:</span><span class="value_KSJD">8.5</span></div><div class="detailItem_cgpA"><span class="label_vtku">⏱️ 时长:</span><span class="value_KSJD">132<!-- --> 分钟</span></div><div class="detailItem_cgpA"><a href="https://www.imdb.com/title/tt0434409/" target="_blank" rel="noopener noreferrer" class="imdbLink_r2ho">🔗 查看IMDB</a></div></div></div></div>
+<h2 class="anchor anchorWithStickyNavbar_LWe7" id="剧情简介">剧情简介<a href="https://ylikl.github.io/webpage_of_us/blog/V-for-Vendetta#%E5%89%A7%E6%83%85%E7%AE%80%E4%BB%8B" class="hash-link" aria-label="剧情简介的直接链接" title="剧情简介的直接链接">​</a></h2>
+<p>People should not be afraid of their governments. Governments should be afraid of their people.</p>
+<p>We are told to remember the idea and not the man. Because a man can fail, He can be caught, he can be killed and forgotten. Witnessed firsthand the power of ideas. Seen people kill in the name of them...and die defending them. But you cannot kiss an idea……cannot touch it or hold it. Ideas do not bleed. They do not feel pain. They do not love.</p>
+<p>作爲“影史經典之作”，其情節或劇情本身或許並不能算是超一流。但電影表達出的“自由”“反抗專制”“思想獨立”，對“無政府主義”的追求卻是濃墨重彩的一筆。像讓子彈飛的“經典臺詞”，無論在何時代都有一定的象徵意義和適用性。</p>
+<p>V就像各個時代的革命者，爲了理想而戰，在成功後卻也無法避開人物偶像化的問題。但V的解決辦法是“犧牲在革命勝利前夕”，本可以“全身而退”的他把選擇權交給了艾薇·哈蒙德，殺身成仁。載著炸藥的火車也炸毀了這個極權的政府。</p>
+<p>影片的思想内核也極具代表性。值得一提的是，大有人因爲内容而將其奉爲圭臬，結合“歷史”上躥下跳，深究起來也只是“為反而反”，説不出來什麽所以然。在被大陸ban掉時也有不少臺媒港媒大做文章，卻也忘了在英國V也一度是禁片，跳梁小丑可笑可笑。</p>
+<p>片中的情節諸如“11月5日”，“拉克希爾拘留中心”等，在任何國家都能找到對應的歷史。電影想教給人們的，是思想獨立，追求真相，向往自由，而不是爲了反而反的騷亂分子。</p>
+<p>時值正午，大雨如注，窗外的花開的正盛，別有風趣。</p>
+<p>So much for this.</p>]]></content>
+        <author>
+            <name>Paddington Bear</name>
+            <uri>https://github.com/ylikl</uri>
+        </author>
+        <category label="科幻" term="科幻"/>
+        <category label="政治" term="政治"/>
+        <category label="惊悚" term="惊悚"/>
+    </entry>
+</feed>

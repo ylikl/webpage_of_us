@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkmy_website=self.webpackChunkmy_website||[]).push([[3927],{3316:e=>{e.exports=JSON.parse('{"blogBasePath":"/webpage_of_us/garden-of-eden","blogTitle":"Garden of Eden","authorsListPath":"/webpage_of_us/garden-of-eden/authors"}')}}]);

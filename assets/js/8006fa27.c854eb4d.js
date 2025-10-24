@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkmy_website=self.webpackChunkmy_website||[]).push([[4991],{9841:t=>{t.exports=JSON.parse('{"authors":[{"name":"Paddington Bear","title":"Author","url":"https://github.com/ylikl","imageURL":"https://github.com/ylikl.png","key":"paddington","page":null,"count":5}]}')}}]);

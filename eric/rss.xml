@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?><?xml-stylesheet type="text/xsl" href="rss.xsl"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+    <channel>
+        <title>Our Website Blog</title>
+        <link>https://ylikl.github.io/webpage_of_us/eric</link>
+        <description>Our Website Blog</description>
+        <lastBuildDate>Thu, 25 Sep 2025 00:00:00 GMT</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <generator>https://github.com/jpmonette/feed</generator>
+        <language>zh-Hans</language>
+        <item>
+            <title><![CDATA[超棒的紫米露]]></title>
+            <link>https://ylikl.github.io/webpage_of_us/eric/sweet_water</link>
+            <guid>https://ylikl.github.io/webpage_of_us/eric/sweet_water</guid>
+            <pubDate>Thu, 25 Sep 2025 00:00:00 GMT</pubDate>
+            <description><![CDATA[久违的又喝了紫米露，真的很甜，真的很爽]]></description>
+            <content:encoded><![CDATA[<p>久违的又喝了紫米露，真的很甜，真的很爽</p>
+<p><img decoding="async" loading="lazy" alt="紫米露" src="https://ylikl.github.io/webpage_of_us/assets/images/sweet-soup-fa81e7d326f132193af20ea6f11281c4.jpg" width="1279" height="1706" class="img_ev3q"></p>
+<p>以前住在学校宿舍，总喜欢喝楼下的甜水，每次都是紫米露。过了凌晨总觉肚子饿，也懒得换拖鞋，拖着腿溜达到门口，掏出一张纸币在柜台，打饭阿叔语言不通，但总归听得懂紫米露三个字。汤桶拿勺子一搅，旋即捞出一勺倒在碗里，没好气嗑在桌子上，还要自己端托盘放勺子。 在桌子上坐定，甚少认识什么同学朋友，也就不左顾右盼，捧着碗大吸一口气，甜腻到要晕厥。</p>
+<p>勺子送入口，软糯粘牙的紫米和Q弹分明的西米，瞬间就变成了虚张声势，不招摇，不喧嚣。仿佛是世间最软的情话：我想你了，我依然静静的在你身旁。 我们曾经有了什么，但又什么都没抓到，求不得，伤别离，莺莺燕燕委婉悠长，嚼出了人生的百转千回爱恨别离。在舌尖碾碎成细小颗粒时迸发开来一发不可收拾。就像在床上急不可耐的二人，忍耐不能拖延不得，长驱直入风卷残云一扫而光。而在一切结束后又依依不舍意犹未尽。这，像极了爱情。</p>
+<p>但价格总归是不便宜，于是每每喝完一碗总有不甘，但也不能。便带着下一次见的期许和盘算踱步出门，连夜晚的睡眠也显得来了更温柔些。好喝好喝！</p>]]></content:encoded>
+            <author>liyukundezhanghao@gmail.com (Eric)</author>
+            <category>美食</category>
+            <category>生活</category>
+        </item>
+        <item>
+            <title><![CDATA[Eric's Bullshit Talking]]></title>
+            <link>https://ylikl.github.io/webpage_of_us/eric/welcome</link>
+            <guid>https://ylikl.github.io/webpage_of_us/eric/welcome</guid>
+            <pubDate>Sat, 20 Sep 2025 00:00:00 GMT</pubDate>
+            <description><![CDATA[单独开设一栏，记录胡言乱语。]]></description>
+            <content:encoded><![CDATA[<p>单独开设一栏，记录胡言乱语。</p>
+<p>天马行空，口无遮拦，大放阙词，上蹿下跳， 大抵难讨喜欢。</p>
+<p>谨言慎行，唯唯诺诺，提心吊胆，如履薄冰， 总归自己难受。</p>
+<p>权当是树洞，想到什么写什么，或是根本不想写，无所谓，无所谓</p>]]></content:encoded>
+            <author>liyukundezhanghao@gmail.com (Eric)</author>
+            <category>欢迎</category>
+        </item>
+    </channel>
+</rss>
